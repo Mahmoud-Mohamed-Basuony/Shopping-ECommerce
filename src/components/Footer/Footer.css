@@ -1,0 +1,41 @@
+footer {
+  background-color: #0f3460;
+}
+.footer-parent {
+  color: #cacaca;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 60px 0;
+}
+.box {
+  width: 22%;
+  margin: 0 auto;
+}
+.box h2,
+.logo {
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.box ul {
+  margin-top: 15px;
+}
+.box ul li,
+p {
+  padding: 5px 0;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 25px;
+}
+@media (max-width: 767px) {
+  .box {
+    width: 40%;
+  }
+}
+@media (max-width: 576px) {
+  .box {
+    width: 60%;
+  }
+}

@@ -1,0 +1,50 @@
+.pearent {
+  display: flex;
+  overflow: hidden;
+  padding-top:130px ;
+}
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  min-width: 100%;
+  transition: transform 0.8s ease-in-out;
+}
+.card-reset {
+  transition: none !important;
+}
+
+.content {
+  flex: 1 1 297px;
+  padding: 30px;
+  h1 {
+    font-size: 3em;
+  }
+  p {
+    padding: 20px 10px 0;
+    font-size: larger;
+  }
+}
+.image {
+  flex: 1 1 297px;
+  display: flex;
+  justify-content: center;
+  height: 300px;
+}
+.image img {
+  max-width: 100%;
+  object-fit: contain;
+}
+.main-section {
+  padding: 60px 0;
+  background-color: #f6f9fc;
+}
+@media (max-width: 767px) {
+    .pearent{
+        width: 80%;
+        margin: auto;
+    }
+    
+}

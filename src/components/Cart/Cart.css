@@ -1,0 +1,154 @@
+.cart-page-container {
+    display: flex;
+    padding: 120px 5% 100px 5%; 
+    gap: 30px;
+    background-color: #f8f9fb;
+    min-height: 100vh;
+    align-items: flex-start;
+}
+
+.cart-items-section {
+    flex: 2.5;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cart-item-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    position: relative;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    border: 1px solid #f0f0f0;
+}
+
+.item-details-wrapper {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.product-img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-right: 30px;
+}
+
+.product-title {
+    font-size: 1.2rem;
+    color: #1a1a1b;
+    margin-bottom: 5px;
+}
+
+.sub-total {
+    color: #002d5b;
+    font-weight: 700;
+    margin-left: 10px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    cursor: pointer;
+    color: #111;
+}
+
+/* --- التعديل الجوهري للزراير هنا --- */
+.controls {
+    display: flex !important;
+    flex-direction: row !important; /* إجبار الوضع الأفقي */
+    flex-wrap: nowrap !important;   /* منع النزول لسطر جديد */
+    align-items: center;
+    gap: 10px;
+    margin-left: 20px;
+}
+
+.ctrl-btn {
+    border: 1px solid #1a1a1b;
+    background: #fff;
+    width: 35px;  /* مقاس ثابت يخلي الزرار مربع */
+    height: 35px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.ctrl-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.summary-section {
+    flex: 1;
+    position: sticky;
+    top: 120px;
+}
+
+.summary-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #f0f0f0;
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #002d5b;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* --- Responsive Media Queries --- */
+
+@media (max-width: 992px) {
+    .cart-page-container {
+        flex-direction: column; 
+        padding: 100px 20px;
+    }
+    
+    .summary-section {
+        width: 100%;
+        position: static; 
+    }
+
+    .cart-items-section {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .cart-item-card {
+        flex-direction: column; 
+        text-align: center;
+        gap: 15px;
+        padding-top: 40px; /* مساحة عشان الـ X متغطيش الكلام */
+    }
+
+    .item-details-wrapper {
+        flex-direction: column;
+    }
+
+    .product-img {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    /* بنأكد تاني في الموبايل الصغير إن الزراير تفضل بالعرض */
+    .controls {
+        margin-left: 0;
+        margin-top: 10px;
+        flex-direction: row !important; 
+    }
+}

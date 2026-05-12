@@ -1,0 +1,37 @@
+.container1{
+    width: 85%;
+    margin: auto;
+    text-align: center;
+}
+.wrapper-parent {
+  display: flex;
+  text-align: center;
+  /* justify-content: space-between; */
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 60px 0px;
+}
+.card-parent {
+  padding: 25px 15px;
+
+  flex: 1 1 150px;
+}
+.card-parent h3 {
+  margin: 20px 0;
+}
+@media (max-width: 767px) {
+  .card-parent {
+    flex: 1 1 210px;
+  }
+}
+.icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: white;
+  /* text-align: center; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto !important;
+}

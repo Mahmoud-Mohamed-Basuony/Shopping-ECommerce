@@ -1,0 +1,49 @@
+.first-details {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(clamp(280px, 49%, 100%), 1fr));
+  gap: 10px;
+  margin: auto;
+
+  margin-top: 30px;
+}
+.image-details {
+  max-height: 400px;
+ 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.image-details img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.content .rate,
+.price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0px;
+  max-width: 300px;
+}
+.content .rate .icon {
+  font-size: 35px;
+}
+.first-details input {
+  width: 50px;
+  display: block;
+  padding: 2px 0px;
+  padding-left: 10px;
+  border-radius: 5px;
+  margin: 20px 0px;
+}
+
+.first-details button {
+  width: 90px;
+  border-radius: 6px;
+  background-color: #0f3460;
+  color: white;
+  padding: 10px 5px;
+  border: none;
+}
